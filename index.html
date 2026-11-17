@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Лучший покер рум</title>
+
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '2704938816591826');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=2704938816591826&ev=PageView&noscript=1"/></noscript>
+<!-- End Meta Pixel Code -->
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    --cream:#e4dac2;
+    --cream-bright:#f1e8cf;
+    --gold-text:#d8b874;
+    --line:rgba(214,183,116,0.17);
+    --gold:rgba(216,184,116,0.75);
+    --btn1:#ead39a;
+    --btn2:#cba658;
+    --ink:#10211a;
+    --rh:clamp(104px,17vw,150px);
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;}
+  body{
+    min-height:100vh;
+    font-family:"Inter",system-ui,sans-serif;
+    color:var(--cream);
+    background:
+      radial-gradient(1200px 640px at 50% -8%, rgba(201,162,92,0.13), transparent 62%),
+      radial-gradient(900px 520px at 50% 114%, rgba(5,22,15,0.55), transparent 60%),
+      linear-gradient(180deg,#0f271d 0%,#0a1c14 48%,#06110b 100%);
+    background-attachment:fixed;
+    -webkit-font-smoothing:antialiased;
+    text-rendering:optimizeLegibility;
+    overflow-x:hidden;
+  }
+
+  .grain{
+    position:fixed; inset:0; z-index:10; pointer-events:none;
+    opacity:0.035; mix-blend-mode:overlay;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+
+  .wrap{
+    position:relative; z-index:1;
+    width:100%; max-width:960px; margin:0 auto;
+    min-height:100vh; min-height:100svh;
+    padding:clamp(4rem,12vh,7rem) clamp(1.25rem,5vw,2rem) clamp(4rem,10vh,6rem);
+    display:flex; flex-direction:column; justify-content:center;
+  }
+
+  /* HEADLINE */
+  .hero{ text-align:center; margin-bottom:clamp(2.6rem,7vh,4.6rem); }
+  .headline{
+    margin:0;
+    font-family:"Playfair Display",Georgia,serif;
+    font-weight:600;
+    font-size:clamp(2.7rem,8.6vw,5.1rem);
+    line-height:1.03; letter-spacing:0.004em;
+    color:var(--cream-bright);
+  }
+  .accent{
+    width:clamp(48px,10vw,76px); height:1px;
+    margin:clamp(1.2rem,3vh,1.8rem) auto 0;
+    background:linear-gradient(90deg,transparent,var(--gold),transparent);
+  }
+
+  /* GRID 2×2 + full-width capstone */
+  .features{ position:relative; width:100%; }
+  .grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    grid-template-rows:var(--rh) var(--rh) var(--rh);
+  }
+  .cell{
+    display:flex; align-items:center; justify-content:center;
+    text-align:center; padding:1.1rem 1rem;
+    color:var(--cream);
+    font-size:clamp(1.02rem,2.5vw,1.42rem);
+    font-weight:400; letter-spacing:0.012em;
+  }
+  .cell.full{ grid-column:1 / -1; color:var(--cream-bright); }
+
+  .ln{ position:absolute; left:0; right:0; height:1px;
+    background:linear-gradient(90deg,transparent,var(--line) 11%,var(--line) 89%,transparent); }
+  .ln.l0{ top:0; }
+  .ln.l1{ top:var(--rh); }
+  .ln.l2{ top:calc(2 * var(--rh)); }
+  .ln.l3{ bottom:0; }
+  .ln.vert{
+    top:0; height:calc(2 * var(--rh)); left:50%; right:auto; width:1px;
+    transform:translateX(-0.5px);
+    background:linear-gradient(180deg,transparent,var(--line) 9%,var(--line) 91%,transparent); }
+
+  /* CTA */
+  .cta-wrap{ text-align:center; margin-top:clamp(3rem,9vh,5rem); }
+  .cta{
+    position:relative; display:inline-block;
+    padding:clamp(1rem,2.4vw,1.25rem) clamp(2.9rem,8vw,4.1rem) clamp(1rem,2.4vw,1.25rem) calc(clamp(2.9rem,8vw,4.1rem) + 0.28em);
+    background:linear-gradient(180deg,var(--btn1),var(--btn2));
+    color:var(--ink); text-decoration:none;
+    font-family:"Inter",sans-serif; font-weight:600;
+    font-size:clamp(0.8rem,2vw,0.92rem);
+    letter-spacing:0.28em; text-transform:uppercase;
+    border-radius:2px;
+    box-shadow:0 10px 42px -12px rgba(216,184,116,0.4), 0 2px 8px rgba(0,0,0,0.45);
+    transition:transform .35s ease, box-shadow .35s ease, filter .35s ease;
+  }
+  .cta::before{
+    content:""; position:absolute; inset:-7px;
+    border:1px solid rgba(216,184,116,0.28); border-radius:4px;
+    transition:inset .35s ease, border-color .35s ease;
+  }
+  .cta:hover{
+    transform:translateY(-2px); filter:brightness(1.05);
+    box-shadow:0 16px 54px -10px rgba(222,190,122,0.55), 0 3px 10px rgba(0,0,0,0.5);
+  }
+  .cta:hover::before{ inset:-10px; border-color:rgba(222,190,122,0.5); }
+  .cta:active{ transform:translateY(0); }
+
+  @media (max-width:380px){
+    :root{ --rh:98px; }
+    .cell{ font-size:0.98rem; padding:0.9rem 0.5rem; }
+    .cta{ letter-spacing:0.2em; }
+  }
+  @media (prefers-reduced-motion:reduce){
+    .cta,.cta::before{ transition:none; }
+  }
+</style>
+</head>
+<body>
+  <div class="grain"></div>
+
+  <main class="wrap">
+    <header class="hero">
+      <h1 class="headline">Лучший покер&nbsp;рум</h1>
+      <div class="accent"></div>
+    </header>
+
+    <section class="features" aria-label="О клубе">
+      <div class="grid">
+        <div class="cell">Покерный клуб №1</div>
+        <div class="cell">Элитный покер</div>
+        <div class="cell">Покер высшей лиги</div>
+        <div class="cell">Твой стол в элите</div>
+        <div class="cell full">Клуб настоящих игроков</div>
+      </div>
+      <span class="ln l0"></span>
+      <span class="ln l1"></span>
+      <span class="ln l2"></span>
+      <span class="ln l3"></span>
+      <span class="ln vert"></span>
+    </section>
+
+    <div class="cta-wrap">
+      <a class="cta"
+         href="http://t.me/+WstRWb5Vwm9iYTAy"
+         rel="noopener"
+         onclick="if(typeof fbq!=='undefined'){fbq('track','Lead');}">
+        Играть
+      </a>
+    </div>
+  </main>
+</body>
+</html>
